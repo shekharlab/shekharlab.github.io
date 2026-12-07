@@ -77,6 +77,8 @@
   note: 
   syllabus: che142-fa23/syllabus.pdf
   materials:
+    - label: Course information
+      file: che142-fa23/course_information.pdf
     - label: Lecture notes
       file: che142-fa23/lecture_notes.pdf
 
