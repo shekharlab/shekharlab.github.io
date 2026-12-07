@@ -96,6 +96,20 @@ nav_order: 6
   </div>
 
   <div class="people-block">
+    <h2>Undergraduate Students</h2>
+    <div class="people-list">
+      <div class="person-entry">
+        <p><strong>Hanyi (Hailey) Wang</strong></p>
+        <p>Biological Science, Peking University; Computer Science, UC Berkeley</p>
+      </div>
+
+      <div class="person-entry">
+        <p><strong>Nehaa Anumolu</strong></p>
+      </div>
+    </div>
+  </div>
+
+  <div class="people-block">
     <h2>Staff Scientists</h2>
     <div class="people-list">
       <div class="person-entry">
@@ -166,6 +180,11 @@ nav_order: 6
       <div class="person-entry">
         <p><strong>Srikant Sagireddy</strong> <span class="person-note">BS, Chemical Engineering (2021)</span></p>
         <p>Current Affiliation: Graduate Student, Stanford University</p>
+      </div>
+
+      <div class="person-entry">
+        <p><strong>Seongeun Yun</strong></p>
+        <p>Current Affiliation: Graduate Student, Georgia Institute of Technology</p>
       </div>
 
       <div class="person-entry">

@@ -15,6 +15,8 @@
   name: Transport Processes
   note: graduate
   syllabus: che250-fa26/syllabus.pdf
+  lectures: 26
+  minutes: 80
   materials:
     - label: Lecture notes
       file: che250-fa26/lecture_notes.pdf
@@ -26,6 +28,8 @@
   name: Chemical Engineering Thermodynamics
   note: with Prof. Laura Hirshfield
   syllabus: che141-sp26/syllabus.pdf
+  lectures: 22
+  minutes: 50
   materials:
     - label: Lecture notes
       file: che141-sp26/lecture_notes.pdf
@@ -36,6 +40,8 @@
   name: Chemical Kinetics and Reaction Engineering
   note: with Prof. Kranthi K. Mandadapu
   syllabus: che142-fa25/syllabus.pdf
+  lectures: 20
+  minutes: 50
   materials:
     - label: Lecture notes
       file: che142-fa25/lecture_notes.pdf
@@ -46,6 +52,8 @@
   name: Chemical Engineering Thermodynamics
   note: 
   syllabus: che141-sp25/syllabus.pdf
+  lectures: 37
+  minutes: 50
   materials:
     - label: Lecture notes
       file: che141-sp25/lecture_notes.pdf
@@ -56,6 +64,8 @@
   name: Chemical Kinetics and Reaction Engineering
   note: with Prof. Neil Razdan
   syllabus: che142-fa24/syllabus.pdf
+  lectures: 16
+  minutes: 50
   materials:
     - label: Lecture notes
       file: che142-fa24/lecture_notes.pdf
@@ -66,6 +76,8 @@
   name: Chemical Engineering Thermodynamics
   note: with Prof. Rui Wang
   syllabus: che141-sp24/syllabus.pdf
+  lectures: 19
+  minutes: 50
   materials:
     - label: Lecture notes
       file: che141-sp24/lecture_notes.pdf
@@ -76,6 +88,8 @@
   name: Chemical Kinetics and Reaction Engineering
   note: 
   syllabus: che142-fa23/syllabus.pdf
+  lectures: 24
+  minutes: 80
   materials:
     - label: Course information
       file: che142-fa23/course_information.pdf
@@ -88,6 +102,8 @@
   name: Chemical Kinetics and Reaction Engineering
   note: 
   syllabus: che142-fa22/syllabus.pdf
+  lectures: 25
+  minutes: 80
   materials:
     - label: Lecture notes
       file: che142-fa22/lecture_notes.pdf
@@ -98,6 +114,9 @@
   name: Transport Processes
   note: with Prof. Joelle Frechette
   syllabus: che150a-sp22/syllabus.pdf
+  teaching_note: "My instruction was cut short for the rest of the semester because of a family emergency."
+  lectures: 6
+  minutes: 50
   materials:
     - label: Lecture notes
       file: che150a-sp22/lecture_notes.pdf
@@ -115,6 +134,8 @@
   name: Transport Processes
   note: with Prof. Susan Muller
   syllabus: che150a-sp21/syllabus.pdf
+  lectures: 17
+  minutes: 50
   materials:
     - label: Lecture notes
       file: che150a-sp21/lecture_notes.pdf
@@ -125,6 +146,8 @@
   name: Chemical Kinetics and Reaction Engineering
   note: 
   syllabus: che142-fa20/syllabus.pdf
+  lectures: 26
+  minutes: 80
   materials:
     - label: Lecture notes
       file: che142-fa20/lecture_notes.pdf
@@ -135,6 +158,7 @@
   name: Data Analytics for Chemical Engineers
   note: with Prof. Ali Mesbah
   syllabus: che143-sp20/syllabus.pdf
+  teaching_note: "I taught 13 lectures of 80 minutes each; the two sets of notes below together cover them."
   materials:
     - label: Lecture notes (handwritten)
       file: che143-sp20/lecture_notes.pdf
