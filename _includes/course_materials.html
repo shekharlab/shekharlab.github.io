@@ -4,7 +4,7 @@
 <ul class="course-materials">
   {% if course.syllabus %}<li><a href="{{ '/assets/course_materials/' | append: course.syllabus | relative_url }}" target="_blank" rel="noopener">Syllabus</a></li>{% endif %}
   {% for item in course.materials %}{% if item.file %}
-  <li><a href="{{ '/assets/course_materials/' | append: item.file | relative_url }}" target="_blank" rel="noopener">{{ item.label }}</a></li>
+  <li><a href="{{ '/assets/course_materials/' | append: item.file | relative_url }}" target="_blank" rel="noopener">{{ item.label }}</a>{% if course.note contains "with Prof." and item.label contains "Lecture notes" %} (includes only the lectures I taught){% endif %}</li>
   {% endif %}{% endfor %}
 </ul>
 <p><a href="{{ '/teaching/' | relative_url }}">&larr; Back to all courses</a></p>
