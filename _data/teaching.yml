@@ -15,13 +15,17 @@
   name: Transport Processes
   note: graduate
   syllabus: che250-fa26/syllabus.pdf
+  materials:
+    - label: Lecture notes
+      file: che250-fa26/lecture_notes.pdf
+
 
 - key: che141-sp26
   term: Spring 2026
   number: CHEM ENG 141
   name: Chemical Engineering Thermodynamics
   note: with Prof. Laura Hirshfield
-  syllabus: 
+  syllabus: che141-sp26/syllabus.pdf
   materials:
     - label: Lecture notes
       file: che141-sp26/lecture_notes.pdf
@@ -31,7 +35,7 @@
   number: CHEM ENG 142
   name: Chemical Kinetics and Reaction Engineering
   note: with Prof. Kranthi K. Mandadapu
-  syllabus: 
+  syllabus: che142-fa25/syllabus.pdf
   materials:
     - label: Lecture notes
       file: che142-fa25/lecture_notes.pdf
@@ -51,7 +55,7 @@
   number: CHEM ENG 142
   name: Chemical Kinetics and Reaction Engineering
   note: with Prof. Neil Razdan
-  syllabus: CBE142_Syllabus_Fall24.pdf
+  syllabus: che142-fa24/syllabus.pdf
   materials:
     - label: Lecture notes
       file: che142-fa24/lecture_notes.pdf
@@ -61,7 +65,7 @@
   number: CHEM ENG 141
   name: Chemical Engineering Thermodynamics
   note: with Prof. Rui Wang
-  syllabus: CBE141_Syllabus_Sp24.pdf
+  syllabus: che141-sp24/syllabus.pdf
   materials:
     - label: Lecture notes
       file: che141-sp24/lecture_notes.pdf
@@ -71,7 +75,7 @@
   number: CHEM ENG 142
   name: Chemical Kinetics and Reaction Engineering
   note: 
-  syllabus: CBE142_Syllabus_Fall23.pdf
+  syllabus: che142-fa23/syllabus.pdf
   materials:
     - label: Lecture notes
       file: che142-fa23/lecture_notes.pdf
@@ -108,7 +112,7 @@
   number: CHEM ENG 150A
   name: Transport Processes
   note: with Prof. Susan Muller
-  syllabus: CBE150A_syllabus_Sp2021.pdf
+  syllabus: che150a-sp21/syllabus.pdf
   materials:
     - label: Lecture notes
       file: che150a-sp21/lecture_notes.pdf
