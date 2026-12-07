@@ -1,0 +1,10 @@
+{% assign course = site.data.teaching | where: "key", page.course | first %}
+<h2>{{ course.number }} : {{ course.name }}</h2>
+<p class="course-meta">{{ course.term }}{% if course.note %} ({{ course.note }}){% endif %}</p>
+<ul class="course-materials">
+  {% if course.syllabus %}<li><a href="{{ '/assets/course_materials/' | append: course.syllabus | relative_url }}" target="_blank" rel="noopener">Syllabus</a></li>{% endif %}
+  {% for item in course.materials %}{% if item.file %}
+  <li><a href="{{ '/assets/course_materials/' | append: item.file | relative_url }}" target="_blank" rel="noopener">{{ item.label }}</a></li>
+  {% endif %}{% endfor %}
+</ul>
+<p><a href="{{ '/teaching/' | relative_url }}">&larr; Back to all courses</a></p>

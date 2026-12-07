@@ -522,3 +522,21 @@ body {
     grid-template-columns: 1fr;
   }
 }
+
+/* Teaching: course list and per-course materials pages */
+.page-content .course-list li {
+  margin-bottom: 0.6rem;
+}
+
+.page-content .course-links {
+  display: block;
+  font-size: 0.92em;
+}
+
+.page-content .course-pending {
+  opacity: 0.5;
+}
+
+.page-content .course-meta {
+  margin-top: -0.4rem;
+}

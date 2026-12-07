@@ -1,0 +1,136 @@
+# Courses taught, newest first. Files live in assets/course_materials/.
+# syllabus / file: path relative to assets/course_materials/. Leave blank until the file is shared;
+# blank entries show as plain text, filled entries become links.
+
+- key: che230-sp27
+  term: Spring 2027
+  number: CHEM ENG 230
+  name: Mathematical Methods in Chemical Engineering
+  note: graduate
+  syllabus: che230-sp27/syllabus.pdf
+
+- key: che250-fa26
+  term: Fall 2026
+  number: CHEM ENG 250
+  name: Transport Processes
+  note: graduate
+  syllabus: che250-fa26/syllabus.pdf
+
+- key: che141-sp26
+  term: Spring 2026
+  number: CHEM ENG 141
+  name: Chemical Engineering Thermodynamics
+  note: with Prof. Laura Hirshfield
+  syllabus: 
+  materials:
+    - label: Lecture notes
+      file: che141-sp26/lecture_notes.pdf
+
+- key: che142-fa25
+  term: Fall 2025
+  number: CHEM ENG 142
+  name: Chemical Kinetics and Reaction Engineering
+  note: with Prof. Kranthi K. Mandadapu
+  syllabus: 
+  materials:
+    - label: Lecture notes
+      file: che142-fa25/lecture_notes.pdf
+
+- key: che141-sp25
+  term: Spring 2025
+  number: CHEM ENG 141
+  name: Chemical Engineering Thermodynamics
+  note: 
+  syllabus: che141-sp25/syllabus.pdf
+  materials:
+    - label: Lecture notes
+      file: che141-sp25/lecture_notes.pdf
+
+- key: che142-fa24
+  term: Fall 2024
+  number: CHEM ENG 142
+  name: Chemical Kinetics and Reaction Engineering
+  note: with Prof. Neil Razdan
+  syllabus: CBE142_Syllabus_Fall24.pdf
+  materials:
+    - label: Lecture notes
+      file: che142-fa24/lecture_notes.pdf
+
+- key: che141-sp24
+  term: Spring 2024
+  number: CHEM ENG 141
+  name: Chemical Engineering Thermodynamics
+  note: with Prof. Rui Wang
+  syllabus: CBE141_Syllabus_Sp24.pdf
+  materials:
+    - label: Lecture notes
+      file: che141-sp24/lecture_notes.pdf
+
+- key: che142-fa23
+  term: Fall 2023
+  number: CHEM ENG 142
+  name: Chemical Kinetics and Reaction Engineering
+  note: 
+  syllabus: CBE142_Syllabus_Fall23.pdf
+  materials:
+    - label: Lecture notes
+      file: che142-fa23/lecture_notes.pdf
+
+- key: che142-fa22
+  term: Fall 2022
+  number: CHEM ENG 142
+  name: Chemical Kinetics and Reaction Engineering
+  note: 
+  syllabus: che142-fa22/syllabus.pdf
+  materials:
+    - label: Lecture notes
+      file: che142-fa22/lecture_notes.pdf
+
+- key: che150a-sp22
+  term: Spring 2022
+  number: CHEM ENG 150A
+  name: Transport Processes
+  note: with Prof. Joelle Frechette
+  syllabus: che150a-sp22/syllabus.pdf
+  materials:
+    - label: Lecture notes
+      file: che150a-sp22/lecture_notes.pdf
+
+- key: che142-fa21
+  term: Fall 2021
+  number: CHEM ENG 142
+  name: Chemical Kinetics and Reaction Engineering
+  note: 
+  syllabus: che142-fa21/syllabus.pdf
+
+- key: che150a-sp21
+  term: Spring 2021
+  number: CHEM ENG 150A
+  name: Transport Processes
+  note: with Prof. Susan Muller
+  syllabus: CBE150A_syllabus_Sp2021.pdf
+  materials:
+    - label: Lecture notes
+      file: che150a-sp21/lecture_notes.pdf
+
+- key: che142-fa20
+  term: Fall 2020
+  number: CHEM ENG 142
+  name: Chemical Kinetics and Reaction Engineering
+  note: 
+  syllabus: che142-fa20/syllabus.pdf
+  materials:
+    - label: Lecture notes
+      file: che142-fa20/lecture_notes.pdf
+
+- key: che143-sp20
+  term: Spring 2020
+  number: CHEM ENG 143
+  name: Data Analytics for Chemical Engineers
+  note: with Prof. Ali Mesbah
+  syllabus: che143-sp20/syllabus.pdf
+  materials:
+    - label: Lecture notes (handwritten)
+      file: che143-sp20/lecture_notes.pdf
+    - label: Lecture notes (typed)
+      file: che143-sp20/lecture_notes_typed.pdf
