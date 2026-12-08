@@ -20,6 +20,20 @@
   materials:
     - label: Lecture notes
       file: che250-fa26/lecture_notes.pdf
+    - label: Homework 1
+      file: che250-fa26/homework_1.pdf
+    - label: Homework 2
+      file: che250-fa26/homework_2.pdf
+    - label: Homework 3
+      file: che250-fa26/homework_3.pdf
+    - label: Homework 4
+      file: che250-fa26/homework_4.pdf
+    - label: Homework 5
+      file: che250-fa26/homework_5.pdf
+    - label: Homework 6
+      file: che250-fa26/homework_6.pdf
+    - label: Midterm
+      file: che250-fa26/midterm.pdf
 
 
 - key: che141-sp26
@@ -33,6 +47,11 @@
   materials:
     - label: Lecture notes
       file: che141-sp26/lecture_notes.pdf
+    - label: Midterm 1
+      file: che141-sp26/midterm_1.pdf
+    - label: Midterm 2
+      file: che141-sp26/midterm_2.pdf
+
 
 - key: che142-fa25
   term: Fall 2025
@@ -57,6 +76,31 @@
   materials:
     - label: Lecture notes
       file: che141-sp25/lecture_notes.pdf
+    - label: Homework 1
+      file: che141-sp25/homework_1.pdf
+    - label: Homework 2
+      file: che141-sp25/homework_2.pdf
+    - label: Homework 3
+      file: che141-sp25/homework_3.pdf
+    - label: Homework 4
+      file: che141-sp25/homework_4.pdf
+    - label: Homework 5
+      file: che141-sp25/homework_5.pdf
+    - label: Homework 6
+      file: che141-sp25/homework_6.pdf
+    - label: Homework 7
+      file: che141-sp25/homework_7.pdf
+    - label: Homework 8
+      file: che141-sp25/homework_8.pdf
+    - label: Homework 9
+      file: che141-sp25/homework_9.pdf
+    - label: Homework 10
+      file: che141-sp25/homework_10.pdf
+    - label: Homework 11
+      file: che141-sp25/homework_11.pdf
+    - label: Homework 12
+      file: che141-sp25/homework_12.pdf
+
 
 - key: che142-fa24
   term: Fall 2024
