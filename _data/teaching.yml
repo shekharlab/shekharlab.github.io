@@ -110,6 +110,10 @@
       file: che142-fa25/homework_10.pdf
     - label: Homework 11
       file: che142-fa25/homework_11.pdf
+    - label: Midterm 1
+      file: che142-fa25/midterm_1.pdf
+    - label: Midterm 2
+      file: che142-fa25/midterm_2.pdf
 
 
 - key: che141-sp25
@@ -147,6 +151,10 @@
       file: che141-sp25/homework_11.pdf
     - label: Homework 12
       file: che141-sp25/homework_12.pdf
+    - label: Midterm 1
+      file: che141-sp25/midterm_1.pdf
+    - label: Midterm 2
+      file: che141-sp25/midterm_2.pdf
 
 
 - key: che142-fa24
@@ -182,6 +190,8 @@
       file: che142-fa24/homework_10.pdf
     - label: Homework 11
       file: che142-fa24/homework_11.pdf
+    - label: Midterm 2
+      file: che142-fa24/midterm_2.pdf
 
 
 - key: che141-sp24
@@ -231,6 +241,10 @@
       file: che142-fa23/homework_10.pdf
     - label: Homework 11
       file: che142-fa23/homework_11.pdf
+    - label: Midterm 1
+      file: che142-fa23/midterm_1.pdf
+    - label: Midterm 2
+      file: che142-fa23/midterm_2.pdf
 
 
 - key: che142-fa22
@@ -264,6 +278,10 @@
       file: che142-fa22/homework_10.pdf
     - label: Homework 11
       file: che142-fa22/homework_11.pdf
+    - label: Midterm 1
+      file: che142-fa22/midterm_1.pdf
+    - label: Midterm 2
+      file: che142-fa22/midterm_2.pdf
 
 
 - key: che150a-sp22
@@ -292,6 +310,10 @@
       file: che142-fa21/homework_6.pdf
     - label: Homework 10
       file: che142-fa21/homework_10.pdf
+    - label: Midterm 1
+      file: che142-fa21/midterm_1.pdf
+    - label: Midterm 2
+      file: che142-fa21/midterm_2.pdf
 
 
 - key: che150a-sp21
@@ -341,6 +363,12 @@
       file: che142-fa20/homework_11.pdf
     - label: Homework 12
       file: che142-fa20/homework_12.pdf
+    - label: Midterm 1
+      file: che142-fa20/midterm_1.pdf
+    - label: Midterm 2
+      file: che142-fa20/midterm_2.pdf
+    - label: Midterm 3
+      file: che142-fa20/midterm_3.pdf
 
 
 - key: che143-sp20
