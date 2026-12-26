@@ -22,3 +22,11 @@
     cronitor('config', { clientKey: '{{site.cronitor_analytics}}' });
   </script>
 {% endif %}
+{% if site.enable_goatcounter_analytics and site.goatcounter_analytics %}
+  <!-- GoatCounter: cookie-free visitor counts; links carrying data-goatcounter-click are counted as download events -->
+  <script
+    data-goatcounter="https://{{ site.goatcounter_analytics }}.goatcounter.com/count"
+    async
+    src="https://gc.zgo.at/count.js"
+  ></script>
+{% endif %}
