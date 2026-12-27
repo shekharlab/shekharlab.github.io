@@ -14,7 +14,7 @@ We are primarily a theory and computation group. We do carry out some experiment
 
 ## Prospective PhD students
 
-I cannot admit students directly. To join the group, you must first be admitted to one of Berkeley's PhD programs. Our group is affiliated with:
+We are interested in recruiting students who are strongly motivated to work at the intersection of the physical sciences and the life sciences. Admission at Berkeley is handled by the PhD programs rather than by individual faculty, so to join the group you must first be admitted to one of them. Our group is affiliated with:
 
 - [Chemical and Biomolecular Engineering](https://chemistry.berkeley.edu/cbe)
 - [Computational Biology](https://ccb.berkeley.edu)
