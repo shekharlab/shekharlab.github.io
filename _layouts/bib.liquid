@@ -147,12 +147,11 @@
           <a href="{{ entry.pdf | prepend: '/assets/pdf/' | relative_url }}" class="btn btn-sm z-depth-0" role="button">PDF</a>
         {% endif %}
       {% endif %}
-      <span
-        class="oa-citation"
-        data-title="{{ entry.title | escape_once }}"
-        data-doi="{{ entry.doi | default: '' | escape_once }}"
-        data-html="{{ entry.html | default: '' | escape_once }}"
-      >citations ...</span>
+      {% comment %} Citation count, refreshed weekly into _data/citations.json by bin/update_citations.py {% endcomment %}
+      {% assign citation = site.data.citations.works[entry.key] %}
+      {% if citation and citation.count and citation.count > 0 %}
+        <a class="oa-citation-badge" href="{{ citation.url }}" target="_blank" rel="noopener noreferrer" title="Citation count, updated {{ site.data.citations.updated }}"><span class="oa-citation-label">citations</span><span class="oa-citation-count">{{ citation.count }}</span></a>
+      {% endif %}
     </div>
     {% if site.enable_publication_badges %}
       {% assign entry_has_altmetric_badge = entry.altmetric or entry.doi or  entry.eprint or entry.pmid or entry.isbn %}
