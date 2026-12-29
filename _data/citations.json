@@ -1,4 +1,329 @@
 {
- "updated": "",
- "works": {}
+ "updated": "2026-12-29",
+ "works": {
+  "allen2025altered": {
+   "count": 12,
+   "url": "https://openalex.org/W4408150804",
+   "doi": "10.1016/j.cub.2025.02.014",
+   "source": "openalex"
+  },
+  "baden2025standardized": {
+   "count": 34,
+   "url": "https://openalex.org/W4410153702",
+   "doi": "10.1371/journal.pbio.3003157",
+   "source": "openalex"
+  },
+  "barouch2013therapeutic": {
+   "count": 723,
+   "url": "https://openalex.org/W2135847964",
+   "doi": "10.1038/nature12744",
+   "source": "openalex"
+  },
+  "benhar2023temporal": {
+   "count": 68,
+   "url": "https://openalex.org/W4321369665",
+   "doi": "10.1038/s41590-023-01437-w",
+   "source": "openalex"
+  },
+  "biton2018t": {
+   "count": 631,
+   "url": "https://openalex.org/W2899352054",
+   "doi": "10.1016/j.cell.2018.10.008",
+   "source": "openalex"
+  },
+  "butrus2023defining": {
+   "count": 4,
+   "url": "https://openalex.org/W4323347667",
+   "doi": "10.1007/978-1-0716-3012-9_2",
+   "source": "openalex"
+  },
+  "butrus2025molecular": {
+   "count": 10,
+   "url": "https://openalex.org/W4410357580",
+   "doi": "10.1371/journal.pbio.3003176",
+   "source": "openalex"
+  },
+  "cheng2022vision": {
+   "count": 145,
+   "url": "https://openalex.org/W4226308686",
+   "doi": "10.1016/j.cell.2021.12.022",
+   "source": "openalex"
+  },
+  "clemot2025chromatin": {
+   "count": 21,
+   "url": "https://openalex.org/W4406357615",
+   "doi": "10.1073/pnas.2405981122",
+   "source": "openalex"
+  },
+  "dahirel2011coordinate": {
+   "count": 204,
+   "url": "https://openalex.org/W2108823152",
+   "doi": "10.1073/pnas.1105315108",
+   "source": "openalex"
+  },
+  "delivanoglou2026sex": {
+   "count": 9,
+   "url": "https://openalex.org/W7140814611",
+   "doi": "10.1016/j.neuron.2026.02.030",
+   "source": "openalex"
+  },
+  "deshpande2024odd": {
+   "count": 6,
+   "url": "https://openalex.org/W4404404417",
+   "doi": "10.48550/arXiv.2411.04309",
+   "source": "openalex"
+  },
+  "farhadi2025capacitive": {
+   "count": 7,
+   "url": "https://openalex.org/W4411207515",
+   "doi": "10.1103/PhysRevE.111.064412",
+   "source": "openalex"
+  },
+  "farrell2018single": {
+   "count": 955,
+   "url": "https://openalex.org/W2800912249",
+   "doi": "10.1126/science.aar3131",
+   "source": "openalex"
+  },
+  "fernandes2025electrochemical": {
+   "count": 4,
+   "url": "https://openalex.org/W4417267812",
+   "doi": "10.1103/m446-4lnj",
+   "source": "openalex"
+  },
+  "fernandes2026bioelectrical": {
+   "count": 1,
+   "url": "https://openalex.org/W7168102075",
+   "doi": "10.64898/2026.07.07.734602",
+   "source": "openalex"
+  },
+  "goetz2022unified": {
+   "count": 246,
+   "url": "https://openalex.org/W4285098669",
+   "doi": "10.1016/j.celrep.2022.111040",
+   "source": "openalex"
+  },
+  "habib2017massively": {
+   "count": 1090,
+   "url": "https://openalex.org/W2747841296",
+   "doi": "10.1038/nmeth.4407",
+   "source": "openalex"
+  },
+  "hahn2023evolution": {
+   "count": 240,
+   "url": "https://openalex.org/W4389670704",
+   "doi": "10.1038/s41586-023-06638-9",
+   "source": "openalex"
+  },
+  "hellevik2024ancient": {
+   "count": 25,
+   "url": "https://openalex.org/W4394854574",
+   "doi": "10.1038/s41559-024-02404-w",
+   "source": "openalex"
+  },
+  "kaczorowski2017continuous": {
+   "count": 150,
+   "url": "https://openalex.org/W2735983558",
+   "doi": "10.1073/pnas.1705065114",
+   "source": "openalex"
+  },
+  "kafetzis2026shark": {
+   "count": 0,
+   "url": "https://openalex.org/W7252905517",
+   "doi": "10.64898/2026.12.16.774491",
+   "source": "openalex"
+  },
+  "kolsch2021molecular": {
+   "count": 108,
+   "url": "https://openalex.org/W3116601342",
+   "doi": "10.1016/j.neuron.2020.12.003",
+   "source": "openalex"
+  },
+  "li2026singlecell": {
+   "count": 83,
+   "url": "https://openalex.org/W7125500658",
+   "doi": "10.1038/s41588-025-02454-1",
+   "source": "openalex"
+  },
+  "macosko2015highly": {
+   "count": 7562,
+   "url": "https://openalex.org/W2102212449",
+   "doi": "10.1016/j.cell.2015.05.002",
+   "source": "openalex"
+  },
+  "moffitt2018molecular": {
+   "count": 1388,
+   "url": "https://openalex.org/W2899224111",
+   "doi": "10.1126/science.aau5324",
+   "source": "openalex"
+  },
+  "ndhlovu2015magnitude": {
+   "count": 322,
+   "url": "https://openalex.org/W2171223785",
+   "doi": "10.1016/j.immuni.2015.08.012",
+   "source": "openalex"
+  },
+  "nimkar2025molecular": {
+   "count": 26,
+   "url": "https://openalex.org/W4413407274",
+   "doi": "10.1016/j.neuron.2025.07.025",
+   "source": "openalex"
+  },
+  "ning2026thickness": {
+   "count": 0,
+   "url": "https://openalex.org/W7140305844",
+   "doi": "10.48550/arXiv.2603.23477",
+   "source": "openalex"
+  },
+  "ning2026voltage": {
+   "count": 0,
+   "url": "https://openalex.org/W7204162661",
+   "doi": "10.48550/arXiv.2608.22121",
+   "source": "openalex"
+  },
+  "pandey2018comprehensive": {
+   "count": 156,
+   "url": "https://openalex.org/W2792626041",
+   "doi": "10.1016/j.cub.2018.02.040",
+   "source": "openalex"
+  },
+  "peng2019molecular": {
+   "count": 477,
+   "url": "https://openalex.org/W2893675751",
+   "doi": "10.1016/j.cell.2019.01.004",
+   "source": "openalex"
+  },
+  "quadeer2014statistical": {
+   "count": 36,
+   "url": "https://openalex.org/W2017052897",
+   "doi": "10.1128/jvi.03812-13",
+   "source": "openalex"
+  },
+  "row2025spatiotemporal": {
+   "count": 17,
+   "url": "https://openalex.org/W4407840837",
+   "doi": "10.1103/PhysRevResearch.7.013185",
+   "source": "openalex"
+  },
+  "shekhar2013spin": {
+   "count": 92,
+   "url": "https://openalex.org/W1515965744",
+   "doi": "10.1103/physreve.88.062705",
+   "source": "openalex"
+  },
+  "shekhar2014automatic": {
+   "count": 237,
+   "url": "https://openalex.org/W2047594345",
+   "doi": "10.1073/pnas.1321405111",
+   "source": "openalex"
+  },
+  "shekhar2016comprehensive": {
+   "count": 1160,
+   "url": "https://openalex.org/W2510746232",
+   "doi": "10.1016/j.cell.2016.07.054",
+   "source": "openalex"
+  },
+  "shekhar2019identification": {
+   "count": 22,
+   "url": "https://openalex.org/W2914451825",
+   "doi": "10.1007/978-1-4939-9057-3_4",
+   "source": "openalex"
+  },
+  "shekhar2021generating": {
+   "count": 54,
+   "url": "https://openalex.org/W3181587624",
+   "doi": "10.1146/annurev-vision-032621-075200",
+   "source": "openalex"
+  },
+  "shekhar2022diversification": {
+   "count": 69,
+   "url": "https://openalex.org/W4225688952",
+   "doi": "10.7554/eLife.73809",
+   "source": "openalex"
+  },
+  "somaiya2025cholinergic": {
+   "count": 2,
+   "url": "https://openalex.org/W4412560247",
+   "doi": "10.1523/JNEUROSCI.0165-25.2025",
+   "source": "openalex"
+  },
+  "stadinski2016hydrophobic": {
+   "count": 189,
+   "url": "https://openalex.org/W2467278060",
+   "doi": "10.1038/ni.3491",
+   "source": "openalex"
+  },
+  "tommasini2025comparative": {
+   "count": 19,
+   "url": "https://openalex.org/W4409541011",
+   "doi": "10.1016/j.cub.2025.03.060",
+   "source": "openalex"
+  },
+  "tommasini2026extreme": {
+   "count": 10,
+   "url": "https://openalex.org/W7134841878",
+   "doi": "10.1126/sciadv.aeg3223",
+   "source": "openalex"
+  },
+  "tran2019single": {
+   "count": 656,
+   "url": "https://openalex.org/W2990382732",
+   "doi": "10.1016/j.neuron.2019.11.006",
+   "source": "openalex"
+  },
+  "van2020cell": {
+   "count": 238,
+   "url": "https://openalex.org/W3020211573",
+   "doi": "10.1073/pnas.2001250117",
+   "source": "openalex"
+  },
+  "villani2017single": {
+   "count": 2699,
+   "url": "https://openalex.org/W2605810679",
+   "doi": "10.1126/science.aah4573",
+   "source": "openalex"
+  },
+  "wang2026transa": {
+   "count": 0,
+   "url": "https://openalex.org/W7235968291",
+   "doi": "10.1038/s41586-026-11235-7",
+   "source": "openalex"
+  },
+  "wareham2022solving": {
+   "count": 397,
+   "url": "https://openalex.org/W4220937678",
+   "doi": "10.1186/s13024-022-00524-0",
+   "source": "openalex"
+  },
+  "werley2017geometry": {
+   "count": 26,
+   "url": "https://openalex.org/W2599513296",
+   "doi": "10.1371/journal.pone.0172671",
+   "source": "openalex"
+  },
+  "whitney2023vision": {
+   "count": 26,
+   "url": "https://openalex.org/W4286268467",
+   "doi": "10.1016/j.neuroscience.2022.07.013",
+   "source": "openalex"
+  },
+  "xie2025spatial": {
+   "count": 16,
+   "url": "https://openalex.org/W4407447245",
+   "doi": "10.1073/pnas.2421022122",
+   "source": "openalex"
+  },
+  "yan2020cell": {
+   "count": 299,
+   "url": "https://openalex.org/W3036431915",
+   "doi": "10.1038/s41598-020-66092-9",
+   "source": "openalex"
+  },
+  "yoo2025establishing": {
+   "count": 2,
+   "url": "https://openalex.org/W4414447628",
+   "doi": "10.1101/2025.09.22.677893",
+   "source": "openalex"
+  }
+ }
 }
